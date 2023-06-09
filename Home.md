@@ -1,4 +1,4 @@
-Welcome to the Fetsy wiki!
+Welcome to the Artsy wiki!
 
 * [Features](https://github.com/LetsGitFunky/Fetsy/wiki/Feature)
 
