@@ -1,1 +1,3 @@
 Welcome to the Fetsy wiki!
+
+[Features](https://github.com/LetsGitFunky/Fetsy/wiki/Feature)
