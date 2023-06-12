@@ -23,21 +23,21 @@ entities: {
         1: {
             id: 1,
             name: "The Kiss",
-            category: 'symbolist'
+            category: 'symbolist',
             description: "Gustav Klimt, 1908",
             price: 45.00,
         },
         2: {
             id: 2,
             name: "Starry Night",
-            category: 'impressionist'
+            category: 'impressionist',
             description: "Van Gogh, 1889",
             price: 45.00,
         },
         3: {
             id: 3,
             name: "Birth of Venus",
-            category: 'renaissance'
+            category: 'renaissance',
             description: "Sandro Botticelli",
             price: 45.00,
         },
