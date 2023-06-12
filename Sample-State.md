@@ -19,7 +19,6 @@ entities: {
         },
     },
 
-/////////////////////////////////////////////////////
     products: {
         1: {
             id: 1,
@@ -64,7 +63,7 @@ entities: {
         1: {
             userId: 1,
             productId: 2,
-            rating: 4.5,
+            rating: 4,
             comment: "wow art, very style",
         },
         2: {
@@ -76,7 +75,7 @@ entities: {
         3: {
             userId: 5,
             productId: 10,
-            rating: 1.3,
+            rating: 1,
             comment: "I don't get it",
         },
     },
