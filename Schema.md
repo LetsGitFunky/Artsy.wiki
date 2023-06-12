@@ -25,7 +25,6 @@
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
 | `category`           | string    | not null                       |
-| `rating`             | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
