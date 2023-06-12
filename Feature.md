@@ -1,6 +1,6 @@
 #  Feature List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Artsy is an Etsy clone where users can view and review products.
 
 ### 1. Hosting (06/16/2023)
 
