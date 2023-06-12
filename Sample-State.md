@@ -10,7 +10,7 @@ entities: {
         2: {
             id: 2,
             username: "michelangelo",
-            email: sistine@chapel.com",
+            email: "sistine@chapel.com",
         },
         3: {
             id: 3,
