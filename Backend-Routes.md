@@ -25,3 +25,7 @@
 ### `products`
 + `GET /api/products` - show all products
 + `GET /api/products/:id` - shows individual product
+
+### `cart_items`
++ `POST /api/cart_items` - add an item to cart
++ `DELETE /api/cart_items/:id` - remove from cart
