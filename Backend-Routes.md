@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - show user information
++ `GET /api/users/:id` - show user information
 + `POST /api/users` - sign up
 
 ### `session`
@@ -28,4 +28,6 @@
 
 ### `cart_items`
 + `POST /api/cart_items` - add an item to cart
++ `GET /api/cart_items` - add an item to cart
 + `DELETE /api/cart_items/:id` - remove from cart
++ `PATCH /api/cart_items/:id` - update cart
