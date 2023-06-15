@@ -7,14 +7,14 @@
   + `SessionForm`
 + `/products`
   + `ProductIndex`
+  + `/products/:productId`
     + `ProductIndexItem`
+      + `/products/:productId/reviews`
+        + `ReviewIndex`
+        + `/products/:productId/reviews/:reviewId`
+          + `ReviewIndexItem`
 + `/users/:userId`
   + `UserComponent`
-  + `CartIndex`
-    + `CartIndexItem`
-+ `/reviews/new`
-  + `ReviewForm`
-+ `/reviews/:reviewId`
-  + `ReviewShow`
-+ `/reviews/:reviewId/edit`
-  + `ReviewForm`
+  + `/users/:userId/cart`
+    + `CartIndex`
+      + `CartIndexItem`
