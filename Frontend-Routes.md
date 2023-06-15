@@ -9,7 +9,7 @@
   + `ProductIndex`
   + `/products/:productId`
     + `ProductIndexItem`
-      + `/products/:productId/reviews`
+     + `/products/:productId/reviews`
         + `ReviewIndex`
         + `/products/:productId/reviews/:reviewId`
           + `ReviewIndexItem`
@@ -18,3 +18,4 @@
   + `/users/:userId/cart`
     + `CartIndex`
       + `CartIndexItem`
+
