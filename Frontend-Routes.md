@@ -1,12 +1,23 @@
 ## Frontend Routes
-+ `/` `Splash`
-+ `/login` `SessionForm`
-+ `/signup` `SessionForm`
-+ `/products` `ProductIndex`
-  + `/products/:productId` `ProductIndexItem`
-     + `/products/:productId/reviews` `ReviewIndex`
-        + `/products/:productId/reviews/:reviewId` `ReviewIndexItem`
-+ `/users/:userId` `UserComponent`
-  + `/users/:userId/cart``CartIndex`
-      + `/users/:userId/cart/productId` `CartIndexItem`
++ `/` 
+  + `Splash`
+  + `CartIndex`
+    + `CartIndexItems`
++ `/login` 
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/products` 
+  + `ProductIndex`
+    + `ProductIndexItem`
++ `/products/:productId`
+  + `ProductShow`
+    + `ReviewIndex`
+      + `ReviewIndexItem`
++ `/profile`
+  + `UserComponent`
+    + `ReviewedItems`
++ `/checkout`
+  + `CartIndex`
+    + `CartIndexItems`
 
