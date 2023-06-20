@@ -1,6 +1,6 @@
 Welcome to the Artsy wiki! Artsy is an Etsy clone, e-commerce single page app.
 
-[Check out the live link via Render](https://artsy-bp61.onrender.com/)
+check out the [Live Link ](https://artsy-bp61.onrender.com/) via Render
 
 * [Features](https://github.com/LetsGitFunky/Fetsy/wiki/Feature)
 
