@@ -4,17 +4,17 @@ entities: {
     users: {
         1: {
             id: 1,
-            username: "daVinci",
+            firstName: "daVinci",
             email: "mona@lisa.com",
         },
         2: {
             id: 2,
-            username: "michelangelo",
+            firstName: "michelangelo",
             email: "sistine@chapel.com",
         },
         3: {
             id: 3,
-            username: "SherylCrow",
+            firstName: "SherylCrow",
             email: "ifItMakesYouM@happy.com",
         },
     },
@@ -64,26 +64,29 @@ entities: {
             userId: 1,
             productId: 2,
             rating: 4,
-            comment: "wow art, very style",
+            title: "great product",
+            body: "wow art, very style",
         },
         2: {
             userId: 2,
             productId: 6,
             rating: 3,
-            comment: "not my cup of tea"
+            title: "not feeling it",
+            body: "not my cup of tea"
         },
         3: {
             userId: 5,
             productId: 10,
             rating: 1,
-            comment: "I don't get it",
+            title: "love it!",
+            body: "beautiful",
         },
     },
     ui: {
         loading: true/false
     },
     errors: {
-        login: ["Incorrect credentials"],
+        signIn: ["Incorrect credentials"],
         reviewSubmit: ["Please enter a valid review"],
         signup: ["Please try again, invalid username/password"]
     },
