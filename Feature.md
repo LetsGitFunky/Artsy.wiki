@@ -23,14 +23,17 @@ Artsy is an Etsy clone where users can view and review products.
   + Users can view a list reviews
   + Users can view a products average rating
 
-### 5. Favorites (06/22, 1 day)
-  + Logged in users can 'favorite' products
-  + The favorite count is displayed for each product
+### 5. Categories (06/22, 1 day)
+  + Users can navigate to product index based on category
+  + Categories displayed on NavBar
 
 ### 6. Dashboard and Profile (06/23, 1 day)
-  + Users have a private dashboard of favorite products and reviews
+  + Users have a private dashboard of products and reviews
 
 ### 7. Cart-items (06/24, 1 day)
   + Logged in users can add items to their cart
+  + Cart items can be edited by changing quantity
+  + Cart items can be removed
 
-### 8. Production README (06/25, 1 day)
+### 8. SearchBar (06/25, 1 day)
+  + Users able to search by product name, description and/or category
