@@ -46,17 +46,20 @@ entities: {
         1: {
             quantity: 3,
             productId: 1,
+            options: "8x10",
             userId: 1,
         },
         2: {
             quantity: 12,
             productId: 2,
-            userId: 2,
+            options: "8x10",
+            userId: 1,
         },
         3: {
             quantity: 2,
             productId: 1,
-            userId: 3,
+            options: "8x10",
+            userId: 1,
         },
     },
     reviews: {
